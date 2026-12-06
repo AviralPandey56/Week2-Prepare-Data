@@ -8,5 +8,5 @@ I split the data into 80% training data and 20% testing data. The split was perf
 
 The project includes a Google Colab notebook, Python source code, requirements file, README, and saved processed-data outputs. This task improved my practical understanding of data cleaning, missing-value handling, encoding, feature scaling, train-test splitting, and avoiding data leakage.
 
-GitHub Project Link: [Paste your Week 2 GitHub repository link here]
-Google Colab Link: [Paste your Week 2 Colab share link here after uploading the notebook].
+GitHub Project Link: [https://github.com/AviralPandey56/Week2-Prepare-Data]
+Google Colab Link: [http://colab.research.google.com/drive/1u9sLLWo01p5_ahyaTKYYyn4I6h0Gtgio].

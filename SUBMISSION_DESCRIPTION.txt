@@ -1,0 +1,12 @@
+I have completed Week 2 of my Machine Learning Internship, titled “Prepare the Data”, using the Titanic dataset and Python in Google Colab. The main objective of this task was to clean the dataset and prepare its features for a future machine learning model.
+
+I first loaded the Titanic dataset with Pandas and selected five input features: passenger class (pclass), sex, age, number of siblings or spouses aboard (sibsp), and ticket fare (fare). I selected these features because they represent passenger and ticket-related information that may help explain survival patterns. The target column was survived.
+
+I inspected missing values and prepared a preprocessing workflow. Missing numeric values were filled using the median calculated from the training data, while missing categorical values were filled using the most frequent category. I converted the text-based sex column into numeric indicator columns with one-hot encoding. I standardized the numeric columns with StandardScaler so that their scales are comparable.
+
+I split the data into 80% training data and 20% testing data. The split was performed before fitting the preprocessing steps. The imputer, encoder, and scaler were fitted only on the training set and then applied to the test set. This prevents information from the test set from leaking into the training process. The test set is kept separate to provide a fair check of how a future model may perform on new, unseen data.
+
+The project includes a Google Colab notebook, Python source code, requirements file, README, and saved processed-data outputs. This task improved my practical understanding of data cleaning, missing-value handling, encoding, feature scaling, train-test splitting, and avoiding data leakage.
+
+GitHub Project Link: [Paste your Week 2 GitHub repository link here]
+Google Colab Link: [Paste your Week 2 Colab share link here after uploading the notebook].
